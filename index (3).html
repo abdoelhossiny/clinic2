@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عيادة د. محمد محمد عبدالهادي للأسنان</title>
+<meta name="claude:search" content="موقع عيادة أسنان د. محمد محمد عبدالهادي. يختار الزائر كشف أو حشو أو زراعة أو عملية أو استفسار ويرسل طلب الحجز عبر واتساب. مواعيد العمل من ١ ظهرا إلى ١٠ مساء. العنوان: قصاصين الأزهار، الشارع الكبير.">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f9f9;--card:#fff;--ink:#0c2f3a;--soft:#4d6b73;--brand:#0b6e75;--mint:#cdebe6;--line:#d5e5e6;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#081e25;--card:#0e2b34;--ink:#e6f4f3;--soft:#9cbcc0;--brand:#5cc9c2;--mint:#143f46;--line:#1e444d;--on:#052127;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#081e25;--card:#0e2b34;--ink:#e6f4f3;--soft:#9cbcc0;--brand:#5cc9c2;--mint:#143f46;--line:#1e444d;--on:#052127;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 Alexandria,Tahoma,sans-serif}
+.w{max-width:940px;margin:auto;padding:0 20px}
+a{color:var(--brand)}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-block:16px;gap:12px}
+header b{font-size:1.05rem}
+.btn{display:inline-block;background:var(--brand);color:var(--on);border:0;border-radius:40px;padding:11px 24px;font:500 1rem Alexandria,Tahoma,sans-serif;text-decoration:none;cursor:pointer}
+.hero{background:var(--mint);border-radius:0 0 50% 50%/0 0 48px 48px;padding:40px 0 64px;text-align:center}
+h1{font-size:clamp(1.8rem,6vw,3rem);line-height:1.4;margin:0 0 8px}
+h2{font-size:1.5rem;margin:48px 0 16px}
+#status{font-weight:700;margin:20px 0 8px}
+.bar{max-width:520px;margin:0 auto 24px}
+.track{height:12px;border-radius:8px;background:var(--card);position:relative;direction:rtl}
+.track i{position:absolute;top:-4px;width:4px;height:20px;background:var(--ink);border-radius:4px}
+.ends{display:flex;justify-content:space-between;font-size:.85rem;color:var(--soft)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.svc button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:80px 80px 18px 18px;padding:26px 14px 18px;font:inherit;cursor:pointer}
+.svc button:hover{border-color:var(--brand)}
+.svc strong{display:block;font-size:1.25rem;color:var(--brand)}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+label{display:grid;gap:4px;font-weight:500}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;width:100%}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.full{grid-column:1/-1}[hidden]{display:none!important}
+#msg{margin:0;font-weight:500}
+footer{margin-top:48px;border-top:1px solid var(--line);padding:24px 0 90px;text-align:center}
+.fab{position:fixed;left:16px;bottom:16px;margin-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 4px 16px #0004}
+</style>
+</head>
+<body>
+<header><div class="w"><b>د. محمد محمد عبدالهادي</b><a class="btn" href="#book">احجز موعد</a></div></header>
+<div class="hero"><div class="w">
+<h1>عيادة د. محمد محمد عبدالهادي<br>لطب الأسنان</h1>
+<p>اختار الخدمة والميعاد المناسب ليك، وابعت طلب الحجز على واتساب.</p>
+<p id="status">مواعيد العمل من ١ ظهرًا إلى ١٠ مساءً</p>
+<div class="bar"><div class="track"><i id="now" hidden></i></div><div class="ends"><span>١ ظهرًا</span><span>١٠ مساءً</span></div></div>
+<a class="btn" href="#book">احجز دلوقتي</a>
+<p>العنوان: قصاصين الأزهار - الشارع الكبير - بجوار مهند فون</p>
+</div></div>
+<main class="w">
+<h2>خدمات العيادة</h2>
+<div class="svc">
+<button data-s="كشف"><strong>كشف</strong>فحص الأسنان وتحديد خطة العلاج</button>
+<button data-s="حشو"><strong>حشو</strong>علاج التسوس وترميم السن</button>
+<button data-s="زراعة أسنان"><strong>زراعة</strong>تعويض الأسنان المفقودة</button>
+<button data-s="عملية"><strong>عملية</strong>جراحات الفم والأسنان</button>
+<button data-s="استفسار"><strong>استفسار</strong>اسأل عن أي حاجة قبل ما تحجز</button>
+</div>
+<h2 id="book">احجز موعدك</h2>
+<form id="f">
+<label>الاسم<input id="name" required autocomplete="name"></label>
+<label>رقم الموبايل<input id="phone" required type="tel" inputmode="tel" dir="ltr" autocomplete="tel" placeholder="01xxxxxxxxx"></label>
+<label>الخدمة<select id="svc"><option>كشف</option><option>حشو</option><option>زراعة أسنان</option><option>عملية</option><option>استفسار</option></select></label>
+<label class="when">اليوم<input id="date" type="date" required></label>
+<label class="when">الساعة<select id="time" required></select></label>
+<label class="full"><span id="nl">ملاحظات (اختياري)</span><textarea id="note" rows="3"></textarea></label>
+<div class="full"><button class="btn" id="send">ابعت الحجز على واتساب</button>
+<p id="msg" role="status"></p></div>
+</form>
+<p>الميعاد بيتأكد بعد رد العيادة عليك على واتساب.</p>
+</main>
+<footer><div class="w">العنوان: قصاصين الأزهار - الشارع الكبير - بجوار مهند فون<br>مواعيد العمل: من ١ ظهرًا إلى ١٠ مساءً<br>واتساب وتليفون: <a href="tel:+201091955679" dir="ltr">01091955679</a></div></footer>
+<a class="btn fab" target="_blank" rel="noopener" href="https://wa.me/201091955679">واتساب</a>
+<script>
+const $=id=>document.getElementById(id);
+const cairo=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return{d:`${p.year}-${p.month}-${p.day}`,m:+p.hour*60+ +p.minute}};
+const label=m=>{const h=Math.floor(m/60);return `${h%12||12}:${m%60?'30':'00'} ${h<15?'ظهرًا':h<18?'عصرًا':'مساءً'}`};
+function slots(){const n=cairo(),old=$('time').value;$('time').innerHTML='<option value="">اختار الساعة</option>';
+for(let m=780;m<1320;m+=30){if($('date').value===n.d&&m<=n.m)continue;$('time').add(new Option(label(m),label(m)))}
+$('time').value=old;if($('time').selectedIndex<0)$('time').value='';
+$('msg').textContent=$('time').length<2?'مواعيد النهارده خلصت، اختار يوم تاني.':''}
+function mode(){const q=$('svc').value==='استفسار';document.querySelectorAll('.when').forEach(e=>e.hidden=q);$('date').required=$('time').required=!q;$('note').required=q;$('nl').textContent=q?'اكتب استفسارك':'ملاحظات (اختياري)';$('send').textContent=q?'ابعت الاستفسار على واتساب':'ابعت الحجز على واتساب'}
+function status(){const n=cairo(),open=n.m>=780&&n.m<1320;$('status').textContent=(open?'دلوقتي في مواعيد العمل':'دلوقتي خارج مواعيد العمل')+' (من ١ ظهرًا إلى ١٠ مساءً)';$('now').hidden=!open;$('now').style.right=(n.m-780)/540*100+'%'}
+$('date').min=cairo().d;$('date').onchange=slots;$('svc').onchange=mode;
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{$('svc').value=b.dataset.s;mode();$('book').scrollIntoView()});
+$('f').onsubmit=e=>{e.preventDefault();const q=$('svc').value==='استفسار';
+const ph=$('phone').value.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[\s-]/g,'');
+if(!/^(\+?20|0)1[0125]\d{8}$/.test(ph)){$('msg').textContent='اكتب رقم موبايل صحيح، مثال: 01012345678';return}
+if(!q){const t=$('time').value;slots();if(!t||$('time').value!==t){$('msg').textContent='اختار ساعة متاحة.';return}}
+let t=`${q?'استفسار':'طلب حجز'} لعيادة د. محمد عبدالهادي\nالاسم: ${$('name').value}\nالموبايل: ${ph}`;
+if(!q)t+=`\nالخدمة: ${$('svc').value}\nاليوم: ${$('date').value}\nالساعة: ${$('time').value}`;
+if($('note').value)t+=`\n${q?'السؤال':'ملاحظات'}: ${$('note').value}`;
+const u='https://wa.me/201091955679?text='+encodeURIComponent(t);
+$('msg').innerHTML='كمّل الإرسال من واتساب. لو ما فتحش، <a target="_blank" rel="noopener">اضغط هنا</a>.';$('msg').querySelector('a').href=u;window.open(u,'_blank','noopener')};
+slots();mode();status();setInterval(status,60000);
+</script>
+</body>
+</html>
